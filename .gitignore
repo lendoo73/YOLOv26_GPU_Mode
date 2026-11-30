@@ -29,6 +29,10 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
-/yolo26[lx].pt
-/yolo26[sx]-seg.pt
-/yolo26x-[co]??.pt
+yolo26[nsmlx].pt
+yolo26[nsmlx]-seg.pt
+yolo26[nsmlx]-sem.pt
+yolo26[nsmlx]-depth.pt
+yolo26[nsmlx]-cls.pt
+yolo26[nsmlx]-pose.pt
+yolo26[nsmlx]-obb.pt
