@@ -1,0 +1,9 @@
+numpy
+opencv-python
+python-dotenv
+streamlit
+telepot
+tensorboard
+torch
+torchvision
+ultralytics
